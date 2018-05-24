@@ -1,2 +1,2 @@
-Welcome to the project-mobile wiki!
-![](https://shonder1.imgbb.com/)
+
+![](https://image.ibb.co/ca40J8/mobile_pieces_desktop.jpg)
