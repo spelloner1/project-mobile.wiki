@@ -1,2 +1,4 @@
 
 ![](https://image.ibb.co/ca40J8/mobile_pieces_desktop.jpg)
+
+MOTO is an application that provides motivational /inspirational support to the user. MOTO will feature motivational speech clips, video clips, and music that can be tailored to the users day, providing them with motivational support around challenging situations in their lives. In essence MOTO is an archive of material that can be tapped into by the user.The app will be designed in a way that the user can setup a profile that enables them to receive prompts from the app during the day around the specific parameters that are set into the feature(almost like setting an alarm clock).MOTO's special feature is the fact that it acts as a personal motivational coach that is at your fingertips.
